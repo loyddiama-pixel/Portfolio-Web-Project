@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">John Loyd</div>
+        <div>
+            <ul class="nav-links">
+            <li><a href="#About">About</a></li>
+            <li><a href="#Experience">Experience</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">John Loyd</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+            <li><a href="#About" onclick="toggleMenu()">About</a></li>
+            <li><a href="#Experience" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="#Projects" onclick="toggleMenu()">Projects</a></li>
+            <li><a href="#Contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section_pic-container">
+            <img src="./assets/unnamed.jpg" alt="John Loyd Profile Picture" class="profile-pic">
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello i'm</p>
+            <h1 class="title">John Loyd Diama</h1>
+            <p class="section__text__p2">Frontend Developer</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open">
+                    Download CV
+                </button>
+                <button class="btn btn-color-1" onclick="location.href='./#Contact'">
+                    Contact info
+                </button>
+            </div>
+            <div id="socials-container">
+                <img src="assets/download.png" alt="My linkedin Profile"
+                class="icon" onclick="location.href='https://linkedin.com/in/john-loyd-a-diama-21b1452b0/'">
+                <img src="assets/download (1).png" alt="My Github Profile"
+                class="icon" onclick="location.href='https://github.com/loyddiama-pixel/'">
+
+            </div>
+        </div>
+    </section>
+    <section id="About">
+        <p class="section__text__p1">Get to know more</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section_pic-container">
+                <img src="assets/e7801f13-b9af-454a-a085-07065c3d0cdf (1).png" alt="Profile Picture"
+                class="about-pic"/>
+            </div>
+            <div class="about-details-container">
+                <div class="about-container">
+                    <div class="details-container">
+                        <img src="assets/Experience-icon.png" alt="Experience Icon"
+                        class="icon">
+                        <h3>Experience</h3>
+                       
+                    </div>
+                    <div class="details-container">
+                        <img src="assets/download (2).png" alt="Education icon"
+                        class="icon">
+                        <h3>Education</h3>
+                        <p>Bachelor Of Science In Computer Science</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>Highly driven computer science student with growing knowledge in web development seeking a web developer internship as my knowledge and experience continue to grow and become more capable for more complex tasks, i'm ready to continue my passion and skills by contributing to a challenging position that will expand myy learning and build my developer skills</p>
+                </div>
+            </div>
+        </div>
+        <img src="assets/download (3).png" alt="Arrow icon" class="arrow"
+        onclick="location.href='./#Experience'">
+    </section>
+    <section id="Experience">
+        <p class="section__text__p1">Explore my</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-container">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>HTML</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                        
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>CSS</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>JavaScript</h3>
+                                <P>Basic</P>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>Visual Basic</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                        
+                    </div>
+                </div>
+                 <div class="details-container">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>Php/Laravel</h3>
+                                <P>Currently learning</P>
+                            </div>
+                        </article>
+                        
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>Nodejs</h3>
+                                <P>Currently learning</P>
+                            </div>
+                        </article>
+
+                        <article>
+                            <img src="assets/checkmark.png" 
+                            alt="Experience-icon"
+                            class="icon">
+                            <div>
+                                <h3>Git</h3>
+                                <P>Basic</P>
+                            </div>
+                        </article>
+                        
+                        
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <img src="assets/download (3).png" alt="Arrow icon" class="arrow"
+        onclick="location.href='./#Experience'">
+    </section>
+    <section id="Projects">
+        <p class="section__text__p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-container">
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="" alt="Project 1" 
+                    class="project-img">
+                </div>
+                <h2 class="experience-sub-title project-title">Project One</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/loyddiama-pixel/'">
+                        Github
+                    </button>
+                        
+                    
+                </div>
+             </div>
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="" alt="Project 2" 
+                    class="project-img">
+                </div>
+                <h2 class="experience-sub-title project-title">Project Two</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/loyddiama-pixel/'">
+                        Github
+                    </button>
+                        
+                    
+                </div>
+             </div>
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="" alt="Project 3" 
+                    class="project-img">
+                </div>
+                <h2 class="experience-sub-title project-title">Project Three</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/loyddiama-pixel/'">
+                        Github
+                    </button>
+                        
+                    
+                </div>
+             </div>
+            </div>
+            </div>
+        <img src="assets/download (3).png" alt="Arrow icon" class="arrow"
+        onclick="location.href='./#Projects'">
+    </section>
+    <section id="Contact">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="assets/download (4).png" alt="email icon"
+                class="icon contact-icon"/>
+            <p><a href="mailto:loyddiama@gmail.com">loyddiama@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="assets/download.png" alt="linkedin icon"
+                class="icon contact-icon"/>
+            <p><a href="https://linkedin.com/in/john-loyd-a-diama-21b1452b0/">Linkedin</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+            <li><a href="#About">About</a></li>
+            <li><a href="#Experience">Experience</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            </ul>
+            </div>
+        </nav>
+        <p>Copyright &#169;2025 John Loyd,All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
